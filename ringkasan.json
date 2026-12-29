@@ -1,0 +1,148 @@
+{
+  "model": "Random Forest",
+  "skenario": "Tuning",
+  "python": "3.12",
+  "versi": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "fitur": [
+    "customer_city",
+    "customer_segment",
+    "account_age_months",
+    "preferred_contact_channel",
+    "product_category",
+    "product_weight_kg",
+    "package_size",
+    "product_certification",
+    "order_priority",
+    "order_value_band",
+    "payment_method",
+    "order_date",
+    "shipping_method",
+    "promised_delivery_days",
+    "locker_distance_km"
+  ],
+  "n_latih": 14401,
+  "n_uji": 5000,
+  "f1_cv": 0.4007129276655581,
+  "metrik": {
+    "Accuracy": 0.27,
+    "Precision": 0.2528830313014827,
+    "Recall": 0.9824,
+    "F1": 0.4022273173927285
+  },
+  "cm": {
+    "TN": 122,
+    "FP": 3628,
+    "FN": 22,
+    "TP": 1228
+  },
+  "f1_acuan": 0.4,
+  "ap": 0.319206607256211,
+  "selisih_ci": [
+    -0.05322671622293232,
+    0.49812353502429696
+  ],
+  "pengulangan": 20,
+  "pengaruh": [
+    {
+      "fitur": "account_age_months",
+      "nama": "Usia akun",
+      "turun_ap": 3.744181521807007,
+      "turun_f1": 0.00658650576172537
+    },
+    {
+      "fitur": "order_priority",
+      "nama": "Prioritas pesanan",
+      "turun_ap": 2.641854576691689,
+      "turun_f1": 0.14055032058049338
+    },
+    {
+      "fitur": "promised_delivery_days",
+      "nama": "Janji pengiriman",
+      "turun_ap": 0.7967644331822658,
+      "turun_f1": 0.14624569064757925
+    },
+    {
+      "fitur": "customer_segment",
+      "nama": "Segmen pelanggan",
+      "turun_ap": 0.1858320224995405,
+      "turun_f1": 0.044940663019148175
+    },
+    {
+      "fitur": "shipping_method",
+      "nama": "Metode kirim",
+      "turun_ap": 0.1383123314190951,
+      "turun_f1": 0.05259433308353433
+    },
+    {
+      "fitur": "package_size",
+      "nama": "Ukuran paket",
+      "turun_ap": 0.09803426278686884,
+      "turun_f1": 0.06144654099099339
+    },
+    {
+      "fitur": "payment_method",
+      "nama": "Metode pembayaran",
+      "turun_ap": 0.033689579243659784,
+      "turun_f1": 0.04165796456763127
+    },
+    {
+      "fitur": "product_certification",
+      "nama": "Sertifikasi",
+      "turun_ap": 0.027154397179583456,
+      "turun_f1": -0.02193968278583175
+    },
+    {
+      "fitur": "order_value_band",
+      "nama": "Rentang nilai",
+      "turun_ap": 0.0032444291508446073,
+      "turun_f1": -0.014879448614242008
+    },
+    {
+      "fitur": "product_category",
+      "nama": "Kategori produk",
+      "turun_ap": -0.02246741142304498,
+      "turun_f1": -0.07778108758113078
+    },
+    {
+      "fitur": "locker_distance_km",
+      "nama": "Jarak loker",
+      "turun_ap": -0.062476516984405484,
+      "turun_f1": -0.021774527950532696
+    },
+    {
+      "fitur": "preferred_contact_channel",
+      "nama": "Saluran kontak",
+      "turun_ap": -0.08838345548061427,
+      "turun_f1": 0.07899363133448661
+    },
+    {
+      "fitur": "product_weight_kg",
+      "nama": "Berat produk",
+      "turun_ap": -0.09715210026707194,
+      "turun_f1": -0.058831956434305936
+    },
+    {
+      "fitur": "order_date",
+      "nama": "Tanggal pesanan",
+      "turun_ap": -0.17703644792877615,
+      "turun_f1": -0.05605255432469287
+    },
+    {
+      "fitur": "customer_city",
+      "nama": "Kota pelanggan",
+      "turun_ap": -0.22816585476120255,
+      "turun_f1": 0.05813797979168922
+    }
+  ],
+  "sha256": {
+    "model_retur.joblib": "fbef72bdf7abbcfa910af1601d8af5c3f011fe6b2b720942a48510113c5ce382",
+    "fitur_retur.py": "8c916875fdb0c32ff19a133e6e6b757d305ec115337c05b08675944918d96c3c"
+  }
+}
